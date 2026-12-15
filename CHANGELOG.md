@@ -14,6 +14,8 @@ Requires Mendix 11 or newer.
 - Integer and Long attributes, next to Decimal.
 - Studio Pro: a design mode preview, properties that hide when they have no effect, and checks for odd settings (one-color gradient, invalid easing, stroke width of 0, negative sizes).
 - Unit tests.
+- Third-party notice for react-trend (Unsplash, MIT) in LICENSE, shipped in the .mpk.
+- Checks: a Compliance workflow (secrets and licenses), a .mpk content check after `npm run release`, and Dependabot.
 
 ### Changed
 - The widget no longer needs a data view: use any list data source.
@@ -28,6 +30,7 @@ Requires Mendix 11 or newer.
 - The CSS class and style set in Studio Pro were ignored.
 - The chart blanked out and replayed its animation every time its data source reloaded.
 - Empty values broke the line; they are now skipped.
+- Releases built on Windows shipped without LICENSE in the .mpk.
 
 ## [1.0.2] - 2025
 

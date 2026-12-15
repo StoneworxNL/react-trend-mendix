@@ -23,6 +23,7 @@
     "lint:fix": "pluggable-widgets-tools lint:fix",
     "prerelease": "npm run lint",
     "release": "pluggable-widgets-tools release:web",
+    "postrelease": "node scripts/check-mpk.mjs",
     "test": "jest --config jest.config.js"
   },
   "devDependencies": {
